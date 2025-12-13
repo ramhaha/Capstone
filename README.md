@@ -2,8 +2,6 @@
 
 Welcome to my capstone.
 
-Professional Assesment
-
 Studying computer science at SNHU has been an amazing learning experience. It helped me build a foundation in a range of skills. I remember learning about databases and SQL in SNHU’s database course, python in Intro to Scripting, recreating 3D images in Computational Graphics and Visualization, and many more skills. I have found new passions and interest within the computer science world and I’m very excited to use these in the real world. This program has truly taught me to keep learning and pushing myself!
 Computer science is a general term that covers a broad range of concepts. The first thing that comes to mind when hearing computer science is ‘coding’. And yes, coding is a big part of computer science. It is the set of instructions that tells the computer what to do. However, there are also other aspects of computer science. At SNHU I learned about data structures and algorithms: choosing the optimal way of getting the answer. Ensuring that the program is secure and thoroughly tested. The importance of finding bugs early on and ensuring our clients can trust us. These are all crucial rules to remember. I also learned the importance of teamwork and collaboration. How efficient it is to work together and build trust.
 
