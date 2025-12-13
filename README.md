@@ -17,5 +17,6 @@ For the database enhancement, the program now takes in the csv file and loads it
 
 [Code Review Video](https://youtu.be/SOzj3mzumzg)
 
+[Original Artifact](docs/RH_Project2(2))
 
 
