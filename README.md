@@ -15,7 +15,7 @@ For the data structures and algorithms enhancement, I introduced a new feature t
 For the database enhancement, the program now takes in the csv file and loads it into a SQL database. The python API connects to the SQL database and executes the queries.
 
 
-[Code Review Test](https://youtu.be/SOzj3mzumzg)
+[Code Review Video](https://youtu.be/SOzj3mzumzg)
 
 
 
