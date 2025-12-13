@@ -19,4 +19,12 @@ For the database enhancement, the program now takes in the csv file and loads it
 
 [Original Artifact](https://github.com/ramhaha/Capstone/tree/df84d02d13160a0f8a43255152c4d2fa93c73442/RH_Project2(2))
 
+[Final Project](https://github.com/ramhaha/Capstone/tree/120895ea774cc901ef4992386951c67b3c104c32/Final%20Project/combined)
+
+[Software Enhancement Narrative](https://github.com/ramhaha/Capstone/blob/120895ea774cc901ef4992386951c67b3c104c32/CS499%20M3%20Narrative.docx)
+
+[Data Structures and Algorithms Narrative](https://github.com/ramhaha/Capstone/blob/120895ea774cc901ef4992386951c67b3c104c32/CS499%20M4%20Narrative.docx)
+
+[Databases Enhancement](https://github.com/ramhaha/Capstone/blob/120895ea774cc901ef4992386951c67b3c104c32/CS499%20M5%20Narrative.docx)
+
 
