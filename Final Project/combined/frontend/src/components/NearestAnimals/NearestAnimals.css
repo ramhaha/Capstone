@@ -1,0 +1,93 @@
+.nearest-animals-container {
+  background-color: aliceblue;
+  border: 1px solid lightsteelblue;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.location-info {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid lightsteelblue;
+}
+
+.location-info h3 {
+  margin: 0 0 8px 0;
+  color: darkslategray;
+  font-size: 18px;
+}
+
+.incident-coords {
+  margin: 0;
+  color: slategray;
+  font-size: 13px;
+  font-family: monospace;
+}
+
+.filter-used {
+  margin: 8px 0 0 0;
+  color: dimgray;
+  font-size: 12px;
+}
+
+.animals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.animal-card {
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  padding: 16px;
+  position: relative;
+}
+
+.distance-badge {
+  position: absolute;
+  top: -12px;
+  right: 16px;
+  background-color: mediumslateblue;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.animal-header h4 {
+  margin: 8px 0 12px 0;
+  color: darkslategray;
+  font-size: 16px;
+}
+
+.rank {
+  background-color: gainsboro;
+  color: dimgray;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.animal-details p {
+  margin: 0 0 8px 0;
+  color: dimgray;
+  font-size: 13px;
+}
+
+.animal-details strong {
+  color: darkslategray;
+}
+
+.coordinates {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid lightgray;
+  color: slategray;
+  font-family: monospace;
+  font-size: 12px;
+}

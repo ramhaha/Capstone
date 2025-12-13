@@ -1,0 +1,64 @@
+.data-table-container {
+  margin: 20px 0;
+}
+
+.filter-bar {
+  margin-bottom: 15px;
+  display: flex;
+}
+
+.filter-input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  flex: 1;
+  max-width: 300px;
+}
+
+.table-wrapper {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.data-table {
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.data-table th {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+  cursor: pointer;
+  min-width: 150px;
+  background-color: #f5f5f5;
+}
+
+.data-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.data-table tbody tr:hover {
+  background-color: #f0f8ff;
+}
+
+.loading {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+}
+
+.error {
+  padding: 20px;
+  background-color: #fee;
+  color: #c33;
+  border-radius: 4px;
+  border: 1px solid #fcc;
+}
+
+.table-info {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #666;
+}

@@ -1,0 +1,52 @@
+age_upon_outcome,animal_id,animal_type,breed,color,date_of_birth,datetime,monthyear,name,outcome_subtype,outcome_type,sex_upon_outcome,location_lat,location_long,age_upon_outcome_in_weeks
+,A000001,Dog,Labrador Retriever Mix,Yellow,,,,Max,,Adoption,Intact Female,30.7345,-97.4867,52
+,A000002,Dog,Chesapeake Bay Retriever,Brown,,,,Bailey,,Adoption,Intact Female,30.758,-97.3855,78
+,A000003,Dog,Newfoundland,Black,,,,Bear,,Adoption,Intact Female,30.6954,-97.5156,104
+,A000004,Dog,German Shepherd,Tan/Black,,,,Duke,,Adoption,Intact Male,30.749,-97.405,65
+,A000005,Dog,Alaskan Malamute,Gray/White,,,,Thor,,Adoption,Intact Male,30.7245,-97.5245,91
+,A000006,Dog,Old English Sheepdog,White/Gray,,,,Buddy,,Adoption,Intact Male,30.789,-97.3756,78
+,A000007,Dog,Siberian Husky,Gray/White,,,,Storm,,Adoption,Intact Male,30.68,-97.42,52
+,A000008,Dog,Rottweiler,Black/Tan,,,,Rex,,Adoption,Intact Male,30.7123,-97.4678,65
+,A000009,Dog,Doberman Pinscher,Black/Tan,,,,Shadow,,Adoption,Intact Male,30.7456,-97.389,39
+,A000010,Dog,Golden Retriever,Golden,,,,Copper,,Adoption,Intact Male,30.7678,-97.4234,52
+,A000011,Dog,Bloodhound,Brown/Black,,,,Scout,,Adoption,Intact Male,30.7234,-97.5123,78
+,A000012,Dog,German Shepherd,Tan/Black,,,,Rocky,,Adoption,Intact Male,39.7392,-104.9903,72
+,A000013,Dog,Alaskan Malamute,Gray/White,,,,Kodiak,,Adoption,Intact Male,39.725,-104.975,96
+,A000014,Dog,German Shepherd,Tan/Black,,,,King,,Adoption,Intact Male,34.0522,-118.2437,68
+,A000015,Dog,Doberman Pinscher,Black/Tan,,,,Nero,,Adoption,Intact Male,34.105,-118.25,45
+,A000016,Dog,Golden Retriever,Golden,,,,Sunny,,Adoption,Intact Female,33.985,-118.265,56
+,A000017,Dog,German Shepherd,Tan/Black,,,,Tiger,,Adoption,Intact Male,37.7749,-122.4194,70
+,A000018,Dog,Labrador Retriever Mix,Black,,,,Cali,,Adoption,Intact Female,37.8,-122.27,54
+,A000019,Dog,German Shepherd,Tan/Black,,,,Justice,,Adoption,Intact Male,40.7128,-74.006,74
+,A000020,Dog,Doberman Pinscher,Black/Tan,,,,Zeus,,Adoption,Intact Male,40.758,-73.9855,48
+,A000021,Dog,Rottweiler,Black/Tan,,,,Brutus,,Adoption,Intact Male,40.6892,-74.0445,76
+,A000022,Dog,German Shepherd,Tan/Black,,,,Chicago,,Adoption,Intact Male,41.8781,-87.6298,66
+,A000023,Dog,Doberman Pinscher,Black/Tan,,,,Windy,,Adoption,Intact Male,41.89,-87.62,44
+,A000024,Dog,German Shepherd,Tan/Black,,,,Houston,,Adoption,Intact Male,29.7604,-95.3698,70
+,A000025,Dog,Rottweiler,Black/Tan,,,,Tank,,Adoption,Intact Male,29.74,-95.39,80
+,A000026,Dog,German Shepherd,Tan/Black,,,,Hurricane,,Adoption,Intact Male,25.7617,-80.1918,68
+,A000027,Dog,Labrador Retriever Mix,Yellow,,,,Sunny,,Adoption,Intact Female,25.78,-80.18,60
+,A000028,Dog,German Shepherd,Tan/Black,,,,Heat,,Adoption,Intact Male,33.4484,-112.0742,72
+,A000029,Dog,Doberman Pinscher,Black/Tan,,,,Desert,,Adoption,Intact Male,33.47,-112.09,46
+,A000030,Dog,German Shepherd,Tan/Black,,,,Rain,,Adoption,Intact Male,47.6062,-122.3321,70
+,A000031,Dog,Siberian Husky,Gray/White,,,,Snow,,Adoption,Intact Male,47.62,-122.31,50
+,A000032,Dog,German Shepherd,Tan/Black,,,,Boston,,Adoption,Intact Male,42.3601,-71.0589,68
+,A000033,Dog,Doberman Pinscher,Black/Tan,,,,Patriot,,Adoption,Intact Male,42.37,-71.04,44
+,A000034,Dog,German Shepherd,Tan/Black,,,,Peach,,Adoption,Intact Male,33.749,-84.388,66
+,A000035,Dog,Rottweiler,Black/Tan,,,,Southern,,Adoption,Intact Male,33.76,-84.38,78
+,A000036,Dog,German Shepherd,Tan/Black,,,,Capitol,,Adoption,Intact Male,38.9072,-77.0369,70
+,A000037,Dog,Doberman Pinscher,Black/Tan,,,,Freedom,,Adoption,Intact Male,38.92,-77.05,48
+,A000038,Dog,German Shepherd,Tan/Black,,,,Vegas,,Adoption,Intact Male,36.1699,-115.1398,72
+,A000039,Dog,Rottweiler,Black/Tan,,,,Lucky,,Adoption,Intact Male,36.18,-115.16,80
+,A000040,Dog,German Shepherd,Tan/Black,,,,Portland,,Adoption,Intact Male,45.5152,-122.6784,68
+,A000041,Dog,Siberian Husky,Gray/White,,,,Rainy,,Adoption,Intact Male,45.53,-122.66,52
+,A000042,Dog,German Shepherd,Tan/Black,,,,Memphis,,Adoption,Intact Male,35.1495,-90.049,70
+,A000043,Dog,Doberman Pinscher,Black/Tan,,,,Blues,,Adoption,Intact Male,35.16,-90.06,46
+,A000044,Dog,German Shepherd,Tan/Black,,,,Detroit,,Adoption,Intact Male,42.3314,-83.0458,66
+,A000045,Dog,Rottweiler,Black/Tan,,,,Motor,,Adoption,Intact Male,42.34,-83.06,76
+,A000046,Dog,German Shepherd,Tan/Black,,,,Nashville,,Adoption,Intact Male,36.1627,-86.7816,68
+,A000047,Dog,Doberman Pinscher,Black/Tan,,,,Country,,Adoption,Intact Male,36.17,-86.79,44
+,A000048,Dog,German Shepherd,Tan/Black,,,,Milwaukee,,Adoption,Intact Male,43.0389,-87.9065,70
+,A000049,Dog,Siberian Husky,Gray/White,,,,Wisconsin,,Adoption,Intact Male,43.05,-87.92,54
+,A000050,Dog,German Shepherd,Tan/Black,,,,Minneapolis,,Adoption,Intact Male,44.9778,-93.265,72
+,A000051,Dog,Alaskan Malamute,Gray/White,,,,Twin,,Adoption,Intact Male,44.99,-93.28,94
